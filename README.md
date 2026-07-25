@@ -6,16 +6,16 @@
 
 <p align="center">
   <a href="https://sarvarbek-sodiqov.uz"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-sarvarbek--sodiqov.uz-0f172a?style=flat-square&logo=vercel&logoColor=white"></a>
-  <a href="mailto:coolsarvar2007@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-coolsarvar2007-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
+  <a href="mailto:sarvarbek.sodiqov.dev@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-sarvarbek.sodiqov.dev-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
   <a href="https://t.me/SarvarbekSodiqov"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-@SarvarbekSodiqov-26A5E4?style=flat-square&logo=telegram&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/sarvarbek-sodiqov-a085a23b7/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Sarvarbek%20Sodiqov-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/sarvarbek-sodiqov/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Sarvarbek%20Sodiqov-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
 </p>
 
 ---
 
 ### 👋 About
 
-- 🧑‍💻 **Frontend Developer at ManaJoy**, building a nationwide marketplace and its admin panel with a team.
+- 🧑‍💻 **Frontend Developer at WebTech MCHJ**, building a nationwide marketplace and its admin panel with a team.
 - 🚀 Outside of work I've shipped **nine full-stack products solo** — and I don't just write them, I **deploy and operate** them.
 - 🖥️ Every project runs on **my own VPS**: Docker · Nginx · PostgreSQL · Let's Encrypt HTTPS. No cold starts, no third-party dashboards — mine end to end.
 - 🎓 Studying Information Security at Tashkent State University of Economics · Full-Stack bootcamp @ Najot Ta'lim.
